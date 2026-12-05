@@ -24,6 +24,7 @@ autonomous agents that run unattended, low-level CLIs.
 - 📈 **[XGrowth](https://github.com/Linus-Shyu/XGrowth)** `JavaScript` — Autonomous growth engine for X: zero-waste API spend, self-evolving hooks.
 - ⛓️ **[Ether-Hunt](https://github.com/Linus-Shyu/Ether-Hunt)** `TypeScript` — AI on-chain audit, ETHOnline 2026 (Hedera x402 · The Graph · Arc).
 - ₿ **[dot-crypto-ticker](https://github.com/Linus-Shyu/dot-crypto-ticker)** `Rust` — Real-time crypto prices on Dot devices.
+- 🧩 **[atcoder-abc487](https://github.com/Linus-Shyu/atcoder-abc487)** `C++` — AtCoder Beginner Contest 487 题解：三题的思路、复杂度与踩坑记录。
 
 </details>
 
